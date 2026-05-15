@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/layout_activity_task3.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/layout/activity_task3.xml"
+    },
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/layout_activity_task2.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/layout/activity_task2.xml"
+    },
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/layout_activity_task1.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/layout/activity_task1.xml"
+    },
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "uit.edu.vn.lab5.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "uit.edu.vn.lab5.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
